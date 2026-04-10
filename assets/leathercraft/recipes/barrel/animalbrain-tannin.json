@@ -1,0 +1,20 @@
+[
+    {
+        "code": "animalbrain-weaktannin",
+        "sealHours": 24,
+        "ingredients": [
+            { "type": "item", "code": "leathercraft:animalbrain", "quantity": 1 },
+            { "type": "item", "code": "game:waterportion", "litres": 25 }
+        ],
+        "output": { "type": "item", "code": "game:weaktanninportion", "litres": 25 }
+    },
+    {
+        "code": "animalbrain-strongtannin",
+        "sealHours": 24,
+        "ingredients": [
+            { "type": "item", "code": "leathercraft:animalbrain", "quantity": 1 },
+            { "type": "item", "code": "game:weaktanninportion", "litres": 25 }
+        ],
+        "output": { "type": "item", "code": "game:strongtanninportion", "litres": 25 }
+    }
+]

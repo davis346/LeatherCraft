@@ -1,0 +1,11 @@
+{
+    "type": "content",
+    "modId": "leathercraft",
+    "name": "Leather Craft",
+    "authors": ["davis346"],
+    "description": "Expanded and more immersive leather making.",
+    "version": "0.1.0",
+    "dependencies": {
+        "game": "*"
+    }
+}

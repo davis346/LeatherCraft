@@ -1,0 +1,62 @@
+[
+    {
+        "op": "add",
+        "path": "/server/behaviors/6/drops/-",
+        "file": "game:entities/animal/mammal/wolf-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/6/drops/-",
+        "file": "game:entities/animal/mammal/bear-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/7/drops/-",
+        "file": "game:entities/animal/mammal/fox-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/7/drops/-",
+        "file": "game:entities/animal/mammal/hyena-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/7/drops/-",
+        "file": "game:entities/animal/mammal/hooved/deer-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/7/drops/-",
+        "file": "game:entities/animal/mammal/hooved/moose-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/6/drops/-",
+        "file": "game:entities/animal/mammal/hooved/pig-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/6/drops/-",
+        "file": "game:entities/animal/mammal/hooved/sheep-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+        "op": "add",
+        "path": "/server/behaviors/7/drops/-",
+        "file": "game:entities/animal/mammal/hooved/goat-adult",
+        "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    },
+    {
+    "op": "add",
+    "path": "/server/behaviors/6/drops/-",
+    "file": "game:entities/animal/mammal/hooved/gazelle-adult",
+    "value": { "type": "item", "code": "leathercraft:animalbrain", "quantity": { "avg": 1, "var": 0 } }
+    }
+]
